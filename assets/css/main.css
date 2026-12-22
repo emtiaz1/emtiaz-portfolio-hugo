@@ -71,6 +71,9 @@ h3 { font: 600 1.15rem/1.35 var(--sans); }
 .facts dd { font: 400 2.5rem/1.1 var(--mono); letter-spacing: -.04em; color: var(--pink); }
 .facts dt { max-width: 17rem; margin-top: .35rem; color: var(--muted); font-size: .95rem; line-height: 1.45; }
 
+/* Running text is justified. Hyphenation keeps the word gaps small in narrow columns. */
+.lede, .prose p, .points li, .body > p:not(.kind), .feature p:not(.kind), .earlier p, .heading p, .papers h4 { text-align: justify; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 5 2 2; }
+
 .section { padding: 5.5rem 0; }
 .tint { background: var(--tint); }
 .split { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr); gap: 2.5rem 4rem; }
