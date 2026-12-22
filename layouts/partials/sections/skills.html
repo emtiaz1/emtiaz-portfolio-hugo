@@ -1,0 +1,4 @@
+<section class="section tint" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills">{{ range hugo.Data.skills }}<div><h3>{{ partial "icon.html" .icon }}{{ .name }}</h3><ul class="tags">{{ range .items }}<li>{{ . }}</li>{{ end }}</ul></div>{{ end }}</div>
+</div></section>

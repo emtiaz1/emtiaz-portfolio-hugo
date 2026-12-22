@@ -1,0 +1,14 @@
+{{- /* Overrides the theme header. Links come from menu.main in hugo.yaml. */ -}}
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="{{ "" | relURL }}" aria-label="{{ site.Title }}, home">{{ partial "logo.html" . }}<span>{{ site.Params.brand }}</span></a>
+    <nav id="menu" aria-label="Main">
+      {{- range site.Menus.main }}
+      <a href="{{ if $.IsHome }}{{ .URL }}{{ else }}{{ "" | relURL }}{{ .URL }}{{ end }}">{{ .Name }}</a>
+      {{- end }}
+    </nav>
+    <button class="icon-button theme-toggle" type="button" aria-label="Switch between light and dark">{{ partial "icon.html" "moon" }}{{ partial "icon.html" "sun" }}</button>
+    <button class="icon-button menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">{{ partial "icon.html" "menu" }}{{ partial "icon.html" "x" }}</button>
+  </div>
+</header>

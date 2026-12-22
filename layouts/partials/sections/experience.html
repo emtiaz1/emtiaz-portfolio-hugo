@@ -1,0 +1,9 @@
+{{- define "partials/rows.html" }}
+<ol class="rows">{{ range . }}<li><span class="when">{{ .dates }}</span><div><h3>{{ or .role .degree }}</h3><p class="where">{{ .place }}{{ with .result }}<b>{{ . }}</b>{{ end }}</p>{{ with .text }}<p>{{ . }}</p>{{ end }}</div></li>{{ end }}</ol>
+{{- end }}
+<section class="section tint" id="experience"><div class="wrap split">
+  <h2>{{ partial "icon.html" "briefcase" }}Experience</h2>{{ partial "rows.html" hugo.Data.experience }}
+</div></section>
+<section class="section" id="education"><div class="wrap split">
+  <h2>{{ partial "icon.html" "graduation-cap" }}Education</h2>{{ partial "rows.html" hugo.Data.education }}
+</div></section>

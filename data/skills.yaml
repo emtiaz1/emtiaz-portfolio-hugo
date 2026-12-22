@@ -1,0 +1,9 @@
+- name: "Machine learning"
+  icon: "brain"
+  items: ["Python", "TensorFlow / Keras", "PyTorch", "Scikit-learn", "CNNs", "Vision Transformers", "Transfer learning", "OpenCV", "Data visualization"]
+- name: "Teaching and academic"
+  icon: "presentation"
+  items: ["Laboratory instruction", "Student mentoring", "Assessment and grading", "Course administration", "Curriculum support", "Journal management"]
+- name: "Software"
+  icon: "wrench"
+  items: ["Flutter", "Dart", "Firebase", "Laravel", "PHP", "MySQL", "JavaScript", "HTML5", "CSS3", "Bootstrap", "Git", "GitHub", "Vercel"]

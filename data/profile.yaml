@@ -1,0 +1,17 @@
+eyebrow: "Teaching Assistant · AI Researcher"
+first: "Montakir Emtiaz"
+last: "Ahmed Rafid"
+lede: "I am a Teaching Assistant at Daffodil International University, and I build deep learning systems for medical imaging and crop disease detection."
+location: "Dhaka, Bangladesh"
+status: "Open to teaching and research"
+seeking: "Currently seeking a Lecturer position in Software Engineering or CSE."
+email: "emtiaz837@gmail.com"
+phone: "+880 1622 252534"
+links:
+  - { name: "GitHub", icon: "git-branch", url: "https://github.com/emtiaz1" }
+  - { name: "LinkedIn", icon: "link", url: "https://www.linkedin.com/in/emtiaz-ahmed-rafid-3a3181396" }
+  - { name: "X", icon: "at-sign", url: "https://x.com/Ahmed51499763" }
+facts:
+  - { value: "11", label: "Publications authored or co-authored, 10 published or accepted" }
+  - { value: "3.94", label: "BSc CGPA out of 4.00" }
+  - { value: "7th", label: "of 50+ teams, National Data Analytics Competition 2025" }

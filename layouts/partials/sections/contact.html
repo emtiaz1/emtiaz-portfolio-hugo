@@ -1,0 +1,9 @@
+{{- $p := hugo.Data.profile -}}
+<section class="contact" id="contact"><div class="wrap split">
+  <div><h2>Let’s make useful <em>things together</em></h2><p class="lede">I am open to research collaborations, teaching positions and AI projects.</p></div>
+  <ul class="ways">
+    <li><a href="mailto:{{ $p.email }}">{{ partial "icon.html" "mail" }}{{ $p.email }}</a></li>
+    <li><a href="tel:{{ replace $p.phone " " "" }}">{{ partial "icon.html" "phone" }}{{ $p.phone }}</a></li>
+    {{- range $p.links }}<li><a href="{{ .url }}" rel="me noopener">{{ partial "icon.html" .icon }}{{ .name }}</a></li>{{ end }}
+  </ul>
+</div></section>

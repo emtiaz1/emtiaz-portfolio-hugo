@@ -1,0 +1,24 @@
+{{- $p := hugo.Data.profile -}}
+{{- $img := resources.Get "images/profile.jpg" -}}
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div>
+    <p class="eyebrow">{{ $p.eyebrow }}</p>
+    <h1>{{ $p.first }} <span>{{ $p.last }}</span></h1>
+    <p class="lede">{{ $p.lede }}</p>
+    <div class="actions">
+      <a class="button" href="#projects">See my projects {{ partial "icon.html" "arrow-down" }}</a>
+      {{- if fileExists "static/cv.pdf" }}
+      <a class="button quiet" href="{{ "cv.pdf" | relURL }}">Download CV {{ partial "icon.html" "file-text" }}</a>
+      {{- else }}
+      <a class="button quiet" href="mailto:{{ $p.email }}">Email me {{ partial "icon.html" "mail" }}</a>
+      {{- end }}
+    </div>
+    <ul class="links">{{ range $p.links }}<li><a href="{{ .url }}" rel="me noopener">{{ partial "icon.html" .icon }}{{ .name }}</a></li>{{ end }}</ul>
+  </div>
+  <figure class="portrait">
+    {{- $a := $img.Fill "430x538 webp q82" }}{{ $b := $img.Fill "860x1075 webp q80" }}
+    <div class="frame"><img src="{{ $a.RelPermalink }}" srcset="{{ $a.RelPermalink }} 1x, {{ $b.RelPermalink }} 2x" width="430" height="538" alt="{{ site.Title }}" fetchpriority="high"></div>
+    <figcaption>{{ partial "icon.html" "map-pin" }}<span>{{ $p.location }}<br>{{ $p.status }}</span></figcaption>
+  </figure>
+</div></section>
+<section class="facts" aria-label="Highlights"><dl class="wrap">{{ range $p.facts }}<div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}</dl></section>

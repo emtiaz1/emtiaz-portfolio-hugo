@@ -1,0 +1,42 @@
+# visual: "matrix" draws the confusion matrix below; "image" shows assets/images/<image>.
+featured:
+  title: "GERD Endoscopy Classification"
+  type: "AI and computer vision"
+  dates: "Oct to Dec 2025"
+  text: "A lightweight Vision Transformer that sorts endoscopy images into four classes, with SHAP and LIME views that show which regions drove each prediction."
+  result: "4,315 of 4,600 validation predictions correct across 5 folds (93.8%)"
+  tags: ["Python", "TensorFlow / Keras", "ViT", "SHAP", "LIME"]
+  code: "https://github.com/emtiaz1/Gerd_Classification"
+  # Source: combined 5-fold confusion matrix in gerd_light_vit.ipynb
+  matrix:
+    labels: ["GERD", "GERD normal", "Polyp", "Polyp normal"]
+    rows:
+      - [1073, 66, 4, 7]
+      - [32, 1100, 17, 1]
+      - [5, 20, 1083, 42]
+      - [7, 3, 81, 1059]
+cards:
+  - title: "Waste2Worth"
+    type: "Web platform"
+    image: "waste2worth.jpg"
+    alt: "Waste2Worth banner with the slogan Turning Trash into Treasure"
+    text: "Community waste management: people report waste with a photo and location, others collect it, and both earn Eco Coins."
+    tags: ["Laravel", "PHP", "MySQL"]
+    code: "https://github.com/emtiaz1/Waste2Worth"
+  - title: "On The Go"
+    type: "Mobile app, Feb to Apr 2025"
+    image: "on-the-go.jpg"
+    alt: "On The Go app logo: a map pin above a road"
+    text: "Cross-platform app with sign-in, a real-time newsfeed, live location tracking and profile management."
+    tags: ["Flutter", "Dart", "Firebase"]
+  - title: "FairDiab"
+    type: "Research code"
+    icon: "heart-pulse"
+    stat: "69,987"
+    stat_label: "patients in the cohort"
+    text: "Predicts 30-day hospital readmission in diabetes, with checks for data leakage, calibration and fairness."
+    tags: ["Python", "XGBoost", "LightGBM", "Optuna"]
+    code: "https://github.com/emtiaz1/FairDiab"
+earlier:
+  - { title: "Student Management System", icon: "school", text: "Java desktop app for registration and academic records.", code: "https://github.com/emtiaz1/studentmanagementsystem" }
+  - { title: "Bank Management System", icon: "landmark", text: "Console app in C for accounts, deposits, withdrawals and balance checks.", code: "https://github.com/emtiaz1/Bank-Management-System-" }

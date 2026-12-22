@@ -1,0 +1,28 @@
+{{- $d := hugo.Data.projects -}}
+<section class="section" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  {{- with $d.featured }}
+  <article class="feature">
+    <figure class="matrix">
+      <table><caption>Rows are the true class, columns the predicted class</caption>
+        <thead><tr><td></td>{{ range .matrix.labels }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
+        <tbody>{{ $labels := .matrix.labels }}{{ range $i, $row := .matrix.rows }}<tr><th scope="row">{{ index $labels $i }}</th>{{ range $j, $v := $row }}<td class="{{ if eq $i $j }}hit{{ else if ge $v 40 }}miss{{ end }}">{{ $v }}</td>{{ end }}</tr>{{ end }}</tbody>
+      </table>
+    </figure>
+    <div>
+      <p class="kind">{{ .type }}, {{ .dates }}</p><h3>{{ .title }}</h3><p>{{ .text }}</p>
+      <p class="note">{{ .result }}</p>
+      <ul class="tags">{{ range .tags }}<li>{{ . }}</li>{{ end }}</ul>
+      <a class="go" href="{{ .code }}" rel="noopener">View code{{ partial "icon.html" "arrow-up-right" }}</a>
+    </div>
+  </article>{{ end }}
+  <div class="cards">{{ range $d.cards }}
+    <article>
+      {{- if .image }}{{ $i := (resources.Get (printf "images/%s" .image)).Fill "720x405 webp q82" }}<img src="{{ $i.RelPermalink }}" width="720" height="405" loading="lazy" alt="{{ .alt }}">{{ end }}
+      {{- if .stat }}<div class="stat">{{ partial "icon.html" .icon }}<strong>{{ .stat }}</strong><span>{{ .stat_label }}</span></div>{{ end }}
+      <div class="body"><p class="kind">{{ .type }}</p><h3>{{ .title }}</h3><p>{{ .text }}</p><ul class="tags">{{ range .tags }}<li>{{ . }}</li>{{ end }}</ul>
+      {{- with .code }}<a class="go" href="{{ . }}" rel="noopener">View code{{ partial "icon.html" "arrow-up-right" }}</a>{{ end }}</div>
+    </article>{{ end }}
+  </div>
+  <ul class="earlier">{{ range $d.earlier }}<li>{{ partial "icon.html" .icon }}<div><h3>{{ .title }}</h3><p>{{ .text }}</p></div><a class="go" href="{{ .code }}" rel="noopener" aria-label="View code for {{ .title }}">View code{{ partial "icon.html" "arrow-up-right" }}</a></li>{{ end }}</ul>
+</div></section>

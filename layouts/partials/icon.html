@@ -1,0 +1,4 @@
+{{- /* Usage: partial "icon.html" "mail". Inlines assets/icons/mail.svg (Lucide, ISC licence). */ -}}
+{{- with resources.Get (printf "icons/%s.svg" .) -}}
+{{ replaceRE `class="[^"]*"` `class="icon" aria-hidden="true" focusable="false"` .Content | safeHTML }}
+{{- else -}}{{ errorf "icon %q not found in assets/icons" . }}{{- end -}}
