@@ -79,12 +79,14 @@ h3 { font: 600 1.15rem/1.35 var(--sans); }
 .note { padding: .1rem 0 .1rem 1rem; border-left: 3px solid var(--pink); font-weight: 600; }
 .prose .note { margin-top: 1.6rem; }
 
-.rows li { display: grid; grid-template-columns: 9.5rem 1fr; gap: .3rem 1.5rem; padding: 1.5rem 0; border-top: 1px solid var(--line); }
-.rows li:first-child { border-top: 0; padding-top: .4rem; }
+.rows .row { display: grid; grid-template-columns: 9.5rem 1fr; gap: .3rem 1.5rem; padding: 1.5rem 0; border-top: 1px solid var(--line); }
+.rows .row:first-child { border-top: 0; padding-top: .4rem; }
 .when { color: var(--pink); font-weight: 600; font-size: .95rem; line-height: 1.65; }
 .where { color: var(--muted); }
 .where b { margin-left: .7rem; color: var(--ink); }
-.rows p + p { margin-top: .5rem; max-width: 40rem; }
+.points { max-width: 42rem; margin-top: .6rem; padding-left: 1.1rem; list-style: square; }
+.points li + li { margin-top: .35rem; }
+.points li::marker { color: var(--pink); }
 
 .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 2.5rem; }
 .skills h3 { display: flex; align-items: center; gap: .6rem; margin-bottom: 1rem; }
@@ -121,10 +123,15 @@ h3 { font: 600 1.15rem/1.35 var(--sans); }
 .heading { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 4rem; align-items: end; margin-bottom: 2rem; }
 .heading p { color: var(--muted); }
 .papers li { display: grid; grid-template-columns: 4rem 1fr auto; gap: .3rem 1.5rem; padding: 1.35rem 0; border-top: 1px solid var(--line); }
-.papers h3 { max-width: 46rem; }
+.papers h4 { max-width: 46rem; margin: 0; font: 600 1.1rem/1.4 var(--sans); }
 .papers p { display: flex; flex-wrap: wrap; gap: .1rem 1rem; margin-top: .35rem; color: var(--muted); }
 .papers .first { color: var(--pink); font-weight: 600; }
-.awards { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 2rem; margin-top: 1rem; padding: 1.3rem 1.5rem; background: var(--panel); border: 1px solid var(--line); }
+.group { margin: 2.6rem 0 .9rem; font: 400 1.35rem/1.3 var(--mono); letter-spacing: -.03em; }
+.heading + .group { margin-top: 0; }
+.status { padding: .25rem 0; color: var(--muted); font-weight: 600; white-space: nowrap; }
+.awards { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.awards li { display: flex; align-items: center; gap: 1rem; padding: 1rem 1.2rem; background: var(--panel); border: 1px solid var(--line); }
+.awards b { display: block; }
 .awards .icon { width: 1.7rem; height: 1.7rem; color: var(--pink); }
 
 .contact { background: var(--hero); padding: 5.5rem 0; }
@@ -152,10 +159,10 @@ h3 { font: 600 1.15rem/1.35 var(--sans); }
   .section, .contact { padding: 3.75rem 0; }
   .hero-grid { grid-template-columns: 1fr; gap: 3rem; padding-top: 2.75rem; padding-bottom: 3.5rem; }
   .portrait { justify-self: center; width: min(88%, 20rem); padding: 0; }
-  .facts dl, .cards, .skills { grid-template-columns: 1fr; }
+  .facts dl, .cards, .skills, .awards { grid-template-columns: 1fr; }
   .facts dl > div { padding: 1.1rem 0; }
   .facts dl > div + div { border-top: 1px solid var(--line); }
-  .rows li, .papers li { grid-template-columns: 1fr; }
+  .rows .row, .papers li { grid-template-columns: 1fr; }
   .feature > div { padding: 1.5rem 1.25rem; }
   .matrix { padding: 1rem .6rem; }
   .matrix table { font-size: .78rem; border-spacing: 3px; }

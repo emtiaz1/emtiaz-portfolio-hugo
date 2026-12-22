@@ -2,7 +2,7 @@
 featured:
   title: "GERD Endoscopy Classification"
   type: "AI and computer vision"
-  dates: "Oct to Dec 2025"
+  dates: "2025"
   text: "A lightweight Vision Transformer that sorts endoscopy images into four classes, with SHAP and LIME views that show which regions drove each prediction."
   result: "4,315 of 4,600 validation predictions correct across 5 folds (93.8%)"
   tags: ["Python", "TensorFlow / Keras", "ViT", "SHAP", "LIME"]
@@ -17,14 +17,14 @@ featured:
       - [7, 3, 81, 1059]
 cards:
   - title: "Waste2Worth"
-    type: "Web platform"
+    type: "Web platform, 2025"
     image: "waste2worth.jpg"
     alt: "Waste2Worth banner with the slogan Turning Trash into Treasure"
     text: "Community waste management: people report waste with a photo and location, others collect it, and both earn Eco Coins."
     tags: ["Laravel", "PHP", "MySQL"]
     code: "https://github.com/emtiaz1/Waste2Worth"
   - title: "On The Go"
-    type: "Mobile app, Feb to Apr 2025"
+    type: "Mobile app, 2025"
     image: "on-the-go.jpg"
     alt: "On The Go app logo: a map pin above a road"
     text: "Cross-platform app with sign-in, a real-time newsfeed, live location tracking and profile management."

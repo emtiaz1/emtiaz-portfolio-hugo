@@ -1,7 +1,11 @@
 <section class="section tint" id="research"><div class="wrap">
-  <div class="heading"><h2>{{ partial "icon.html" "book-open" }}Publications</h2><p>Six papers with a DOI, newest first. The full count is 11, of which 10 are published or accepted.</p></div>
-  <ol class="papers">{{ range hugo.Data.publications }}
-    <li><span class="when">{{ .year }}</span><div><h3>{{ .title }}</h3><p>{{ .venue }}<span>{{ .kind }}</span><span{{ if eq .role "First author" }} class="first"{{ end }}>{{ .role }}</span></p></div><a class="go" href="https://doi.org/{{ .doi }}" rel="noopener" aria-label="DOI for {{ .title }}">DOI{{ partial "icon.html" "arrow-up-right" }}</a></li>{{ end }}
-  </ol>
-  <div class="awards">{{ partial "icon.html" "award" }}<p><b>7th of 50+ teams</b>, National Data Analytics Competition 2025</p><p><b>Finalist</b>, Unlock the Algorithm and TakeOff, Fall 2022</p></div>
+  <div class="heading"><h2>{{ partial "icon.html" "book-open" }}Publications</h2><p>Eleven papers published or accepted, and one under review.</p></div>
+  {{- range hugo.Data.publications }}
+  <h3 class="group">{{ .group }}</h3>
+  <ol class="papers">{{ range .papers }}
+    <li><span class="when">{{ .year }}</span><div><h4>{{ .title }}</h4>{{ if or .venue .role }}<p>{{ .venue }}{{ with .role }}<span{{ if eq . "First author" }} class="first"{{ end }}>{{ . }}</span>{{ end }}</p>{{ end }}</div>
+    {{- if .doi }}<a class="go" href="https://doi.org/{{ .doi }}" rel="noopener" aria-label="DOI for {{ .title }}">DOI{{ partial "icon.html" "arrow-up-right" }}</a>{{ else }}<span class="status">{{ .status }}</span>{{ end }}</li>{{ end }}
+  </ol>{{ end }}
+  <h3 class="group" id="awards">Awards</h3>
+  <ul class="awards">{{ range hugo.Data.awards }}<li>{{ partial "icon.html" "award" }}<p><b>{{ .title }}</b>{{ .detail }}</p></li>{{ end }}</ul>
 </div></section>

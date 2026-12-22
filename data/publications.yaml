@@ -1,7 +1,18 @@
-# Titles and author positions checked against OpenAlex by DOI, 22 December 2026.
-- { year: 2026, kind: "Journal", venue: "Multimedia Tools and Applications, Springer", role: "Co-author", doi: "10.1007/s11042-026-21800-x", title: "Fine-grained feature learning ensemble networks for colorectal cancer classification: bridging feature-level fusion with rank-based ensemble model" }
-- { year: 2026, kind: "Conference", venue: "IEEE QPAIN", role: "Second author", doi: "10.1109/QPAIN69676.2026.11546427", title: "HibiLite-CNN: Accurate Hibiscus Leaf Disease Classification with Minimal Computational Overhead" }
-- { year: 2026, kind: "Conference", venue: "IEEE QPAIN", role: "Co-author", doi: "10.1109/QPAIN69676.2026.11546074", title: "HemoNet-B0: Combining Local and Global Feature Modeling for Blood Cell Classification" }
-- { year: 2025, kind: "Conference", venue: "IEEE ICCIT", role: "First author", doi: "10.1109/iccit68739.2025.11490178", title: "EndoLite-ViT: A Lightweight Vision Transformer for Explainable Automated Gastrointestinal Disease Classification" }
-- { year: 2025, kind: "Conference", venue: "IEEE ICCIT", role: "Second author", doi: "10.1109/iccit68739.2025.11491346", title: "E-Net: Optimized Lightweight CNN for Accurate Lung Cancer Classification" }
-- { year: 2025, kind: "Conference", venue: "BIM 2025, Springer", role: "Co-author", doi: "10.1007/978-3-032-15764-5_43", title: "SO-EnsNet: An Ensemble Model for Sweet Orange Leaf Disease Classification" }
+# From the CV of 20 December 2026. DOI titles and author positions checked against OpenAlex, 22 December 2026.
+# Leave out "doi" for a paper that has none yet and set "status" instead.
+- group: "Journal articles"
+  papers:
+    - { year: "2026", venue: "Multimedia Tools and Applications 85, 658", role: "Co-author", doi: "10.1007/s11042-026-21800-x", title: "Fine-grained feature learning ensemble networks for colorectal cancer classification: bridging feature-level fusion with rank-based ensemble model" }
+    - { venue: "Emerging Science Journal", status: "Accepted", title: "AgriViTX: An explainable Vision Transformer model for multi-crop disease detection with farmer-centric deployment" }
+    - { status: "Under review", title: "A two-stream hybrid model with feature-level fusion for explainable colorectal cancer tissue classification" }
+- group: "Conference papers"
+  papers:
+    - { year: "2026", venue: "QPAIN 2026, IEEE", role: "Co-author", doi: "10.1109/QPAIN69676.2026.11546074", title: "HemoNet-B0: Combining local and global feature modeling for blood cell classification" }
+    - { year: "2026", venue: "QPAIN 2026, IEEE", role: "Second author", doi: "10.1109/QPAIN69676.2026.11546427", title: "HibiLite-CNN: Accurate hibiscus leaf disease classification with minimal computational overhead" }
+    - { year: "2025", venue: "ICCIT 2025, IEEE", role: "First author", doi: "10.1109/iccit68739.2025.11490178", title: "EndoLite-ViT: A lightweight Vision Transformer for explainable automated gastrointestinal disease classification" }
+    - { year: "2025", venue: "BECITHCON 2025, IEEE", role: "First author", doi: "10.1109/becithcon69222.2025.11504069", title: "GPNet: Lightweight DCNN for GERD and colorectal polyp classification with SHAP explainability" }
+    - { year: "2025", venue: "BECITHCON 2025, IEEE", role: "First author", doi: "10.1109/becithcon69222.2025.11504305", title: "HDENet: Merging EfficientNet and DenseNet for explainable cotton disease classification" }
+    - { year: "2025", venue: "ICCIT 2025, IEEE", role: "Second author", doi: "10.1109/iccit68739.2025.11491346", title: "E-Net: Optimized lightweight CNN for accurate lung cancer classification" }
+    - { year: "2025", venue: "BIM 2025, Springer", role: "Co-author", doi: "10.1007/978-3-032-15764-5_43", title: "SO-EnsNet: An ensemble model for sweet orange leaf disease classification" }
+    - { year: "2025", venue: "IDAA 2025, Taylor & Francis", status: "Accepted", title: "RubberViT-Lite: A lightweight Vision Transformer for accurate classification of rubber leaf diseases with explainable AI" }
+    - { year: "2025", venue: "ConfBIM 2025, Taylor & Francis", status: "Accepted", title: "An ensemble-based approach for Parkinson’s disease prediction leveraging clinical and lifestyle data" }

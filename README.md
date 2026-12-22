@@ -24,12 +24,12 @@ Then open the address Hugo prints. If the theme folder is empty, run `git submod
 | About text | `content/_index.md` |
 | Name, contact, highlights | `data/profile.yaml` |
 | Experience, education, skills | `data/experience.yaml`, `data/education.yaml`, `data/skills.yaml` |
-| Projects, publications | `data/projects.yaml`, `data/publications.yaml` |
+| Projects, publications | `data/projects.yaml`, `data/publications.yaml`, `data/awards.yaml` |
 | Menu, site title | `hugo.yaml` |
 | Colors and layout | `assets/css/main.css` |
 | Logo | `layouts/partials/logo.html`, `static/favicon.svg` |
 
-Add a file named `static/cv.pdf` and a "Download CV" button appears on the first screen.
+The "Download CV" button uses `static/cv.pdf`. It is a public copy without the street address and the referees' contact details.
 
 ## How it uses the theme
 

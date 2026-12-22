@@ -6,8 +6,8 @@ enableRobotsTXT: true
 disableKinds: ["taxonomy", "term", "rss"]
 
 params:
-  tagline: "Teaching Assistant and AI Researcher"
-  description: "Portfolio of Montakir Emtiaz Ahmed Rafid, Teaching Assistant at Daffodil International University and researcher in medical imaging, crop disease detection and explainable AI."
+  tagline: "AI Researcher and MSc student"
+  description: "Portfolio of Montakir Emtiaz Ahmed Rafid, AI researcher and MSc student at Daffodil International University."
   brand: "Emtiaz"
 
 # The header partial builds the navigation from this list.
